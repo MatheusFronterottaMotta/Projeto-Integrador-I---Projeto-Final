@@ -1,0 +1,97 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #ECECEC;
+    background-repeat: no-repeat;
+    background-position: center -50px;
+}
+
+li {
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.cabecalho {
+    margin: 0px;
+    background-color: #044272;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.titulo {
+    color: white;
+    background-image: radial-gradient(circle, #00bcf7, #00688a);
+    border-color: #00bcf7;
+    font-size: 35px;
+    text-align: center;
+    font-family: Arial;
+    border-radius: 20px;
+    margin-top: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    width: 900px;
+}
+
+.opcoes {
+    background-color: #13b9ed;
+    justify-content: space-between;
+    display: flex;
+    list-style: none;
+    padding-left: 500px;
+    padding-right: 500px;
+    margin: 0px;
+}
+
+.opcao {
+    background-color: #13b9ed;
+    font-size: large;
+    border-style: none;
+    font-weight: bold;
+    font-family: Arial;
+    color: white;
+}
+
+button:hover {
+    color: black;
+}
+
+.caixa {
+    width: 550px;
+    background-color: #FFF7F4;
+    border-style: solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+
+.pix {
+    width: 50%;
+    padding-bottom: 20px;
+}
+
+.codigo {
+    width: 60%
+}
+
+.texto {
+    text-align: center;
+    font-size: xxx-large;
+    font-family: Arial;
+}
+
+.final {
+    background-color: #044272;
+    margin: 0px;
+    padding: 20px;
+    width: 1880px;
+    position: absolute;
+    bottom: 0;
+}
