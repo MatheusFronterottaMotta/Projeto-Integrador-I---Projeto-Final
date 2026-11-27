@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel = "stylesheet" href = "css.css">
+    <title>Todos Por Um | Doações Humanitárias</title>
+</head>
+
+<body>
+    <header>
+        <h3 class = "cabecalho">
+            <p class = "titulo">TODOS POR UM | DOAÇÕES HUMANITÁRIAS</p>
+            <ul class = "opcoes">
+                <li><a href = "../Início/Início.html"><button class = "opcao">INÍCIO</button></a></li>
+                <li><button class = "opcao">CRIAR</button></li>
+                <li><a href = "../Lista de Campanhas/ListadeCampanhas.html"><button class = "opcao">DOAR</button></a></li>
+                <li><button class = "opcao">CONTA</button></li>
+            </ul>
+        </h3>
+    </header>
+
+<div class="barra-pesquisa-container">
+    <div class="barra-pesquisa">
+        <input type="text" class="campo-pesquisa" placeholder="Pesquisar...">
+        
+        <!-- Botão de Buscar -->
+        <button type="button" class="btn-icone" id="btn-buscar" aria-label="Pesquisar">
+            <svg class="icone-img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+        </button>
+
+        <div class="filtro-wrapper">
+    <button type="button" class="btn-icone" id="btn-filtro" aria-label="Filtrar">
+        <img src="Vector.png" alt="Filtrar" class="icone-img">
+    </button>
+
+    <ul class="menu-filtro" id="menu-filtro">
+        <li class="opcao-filtro" id="filtro-autoimune">Doenças autoimunes</li>
+        <li class="opcao-filtro">Cânceres</li>
+        <li class="opcao-filtro">Doenças raras</li>
+    </ul>
+        </div>
+    </div>
+</div>
+
+<div class="container-cards">
+    <div class="box" style="background-image: url('sick\ person\ 1\ 1.png');">
+        <div class="card-conteudo">
+            <h2 class="card-titulo">Juntos Pela Ana</h2>
+            <p class="card-subtitulo">Cardiopatia</p>
+            <div class="barra-progresso">
+                <div class="progresso-preenchido" style="width: 75%;"></div>
+                <span class="progresso-texto">75% ( R$ 37.500,00 / R$ 50.000,00 )</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="box" style="background-image: url('sick\ person\ 1\ 4.png');">
+        <div class="card-conteudo">
+            <h2 class="card-titulo">Juntos Pela Laura</h2>
+            <p class="card-subtitulo">Câncer</p>
+            <div class="barra-progresso">
+                <div class="progresso-preenchido" style="width: 5%;"></div>
+                <span class="progresso-texto">5% ( R$ 1.500,00 / R$ 30.000,00 )</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="box" style="background-image: url('Carlos.jpg.jpeg');">
+        <div class="card-conteudo">
+            <h2 class="card-titulo">Juntos pelo Carlos</h2>
+            <p class="card-subtitulo">Amnesia</p>
+            <div class="barra-progresso">
+                <div class="progresso-preenchido" style="width: 5%;"></div>
+                <span class="progresso-texto">5% ( R$ 2.000,00 / R$ 10.000,00 )</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="box" style="background-image: url('toguro.webp');">
+>        <div class="card-conteudo">
+            <h2 class="card-titulo">Juntos pelo Tiago</h2>
+            <p class="card-subtitulo">Hemorragia Interna</p>
+            <div class="barra-progresso">
+                <div class="progresso-preenchido" style="width: 5%;"></div>
+                <span class="progresso-texto">5% ( R$ 6.700,00 / R$ 15.000,00 )</span>
+            </div>
+        </div>
+    </div>
+    </div>
+
+</div>
+        <ul class = "botoes">
+            <li><a href = "../Lista de Campanhas/ListadeCampanhas.html">
+        </ul>
+    <footer>
+        <h1 class = "final"></h1>
+    </footer>
+
+    <script src="java.js" ></script>
+
+</body>
+</html>
