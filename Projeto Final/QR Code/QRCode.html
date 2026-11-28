@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="refresh" content="10; ../Loading/Loading.html">
     <link rel = "stylesheet" href = "QRCode.css">
     <title>Todos Por Um | Doações Humanitárias</title>
 </head>
+
 <body>
     <header>
         <h3 class = "cabecalho">
@@ -13,22 +15,25 @@
             <ul class = "opcoes">
                 <li><a href = "../Início/Início.html"><button class = "opcao">INÍCIO</button></a></li>
                 <li><button class = "opcao">CRIAR</button></li>
-                <li><a href = "../Lista de Campanhas/ListadeCampanhas.html"><button class = "opcao">DOAR</button></a></li>
+                <li><a href = "../Lista de Campanhas/ListaDeCampanhas.html"><button class = "opcao">DOAR</button></a></li>
                 <li><button class = "opcao">CONTA</button></li>
             </ul>
         </h3>
     </header>
+
     <section>
         <div class = "caixa">
-            <img class = "pix" src = "../Imagens/Pix.png" alt = "logo do pix"></img>
-            <img class = "codigo" src = "../Imagens/Codigo.png" alt = "qr code"></img>
+            <img class = "pix" src = "../Imagens/Pix.png" alt = "logo do pix">
+            <img class = "codigo" src = "../Imagens/Codigo.png" alt = "qr code">
             <h1 class = "texto" >EXPIRA EM 5 MINUTOS</h1>
             <p id="dados-doacao" class="dados-doacao"></p>
-            <script>const dados = new URLSearchParams(window.location.search); const valor = dados.get("valor"); const nome = dados.get("nome"); if (valor) document.getElementById("dados-doacao").textContent = "Doação de R$ " + Number(valor).toLocaleString("pt-BR", {minimumFractionDigits: 2}) + (nome ? " — " + nome : "");</script>
+            <script src = "QRCode.js"></script>
         </div>
     </section>
+
     <footer>
         <h1 class = "final"></h1>
     </footer>
+
 </body>
 </html>

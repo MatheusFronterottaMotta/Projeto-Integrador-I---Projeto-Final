@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <link rel = "stylesheet" href = "Campanha.css">
     <title>Todos Por Um | Doações Humanitárias</title>
 </head>
+
 <body>
     <header>
         <h3 class = "cabecalho">
@@ -17,6 +19,7 @@
             </ul>
         </h3>
     </header>
+
     <main class = "corpo">
         <div class = "coluna-esquerda">
             <img class = "foto-principal" id = "foto-principal" src = "../Imagens/Miguel.jpg" alt = "Miguel no hospital">
@@ -51,19 +54,11 @@
             </div>
         </div>
     </main>
+
     <footer>
         <h1 class = "final"></h1>
     </footer>
-    <script>
-        const fotoPrincipal = document.getElementById("foto-principal");
-        const miniaturas = document.querySelectorAll(".miniatura");
 
-        miniaturas.forEach(function(miniatura) {
-            miniatura.addEventListener("click", function() {
-                fotoPrincipal.src = miniatura.src;
-                fotoPrincipal.alt = miniatura.alt;
-            });
-        });
-    </script>
+    <script src = "Campanha.js"></script>
 </body>
 </html>
