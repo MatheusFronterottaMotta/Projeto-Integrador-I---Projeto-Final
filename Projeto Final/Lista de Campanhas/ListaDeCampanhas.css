@@ -190,21 +190,17 @@ button:hover {
     font-size: 13px;
     font-weight: bold;
     color: #000000;
-}s
-
-.final {
-    background-color: #044272;
-    margin: 0px;
-    padding: 20px;
-    width: 1880px;
-    position: absolute;
-    bottom: 0;
 }
 
 .barra-pesquisa-container {
     display: flex;
     justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
     padding: 20px;
+    margin: 0 auto;
 }
 
 .barra-pesquisa {
@@ -279,3 +275,25 @@ button:hover {
     cursor: pointer;
 }
 
+
+.menu-filtro { z-index: 10; top: 100%; right: 0; }
+.opcao-filtro:hover { background-color: #e8f7fc; }
+.container-cards { grid-template-columns: repeat(auto-fit, minmax(280px, 600px)); }
+.box { width: min(600px, calc(100% - 30px)); margin-left: 0; }
+
+.link-campanha { color: inherit; text-decoration: none; display: contents; }
+.link-campanha .box { cursor: pointer; }
+
+/* Barra inferior azul, igual à página inicial */
+.final {
+    background-color: #044272;
+    margin: 0;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
+}

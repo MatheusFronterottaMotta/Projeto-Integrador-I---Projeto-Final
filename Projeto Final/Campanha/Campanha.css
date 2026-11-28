@@ -81,7 +81,7 @@ button:hover {
 
 .foto-principal {
     width: 55%;
-    height:100%;
+    height: auto;
     object-fit: cover;
     margin-left: 220px;
     border-style: solid;
@@ -97,6 +97,7 @@ button:hover {
 }
 
 .miniaturas img {
+    cursor: pointer;
     width: 100%;
     aspect-ratio: 4 / 2.75;
     object-fit: cover;

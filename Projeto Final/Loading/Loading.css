@@ -66,11 +66,17 @@ button:hover {
     margin-right: auto;
 }
 
+
+/* Barra inferior ajustada para caber na viewport */
 .final {
     background-color: #044272;
-    margin: 0px;
+    margin: 0;
     padding: 20px;
-    width: 1880px;
-    position: absolute;
+    width: 100%;
+    box-sizing: border-box;
+    position: fixed;
     bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
 }

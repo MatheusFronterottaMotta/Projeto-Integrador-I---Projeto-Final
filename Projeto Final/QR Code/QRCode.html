@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="refresh" content="10; ../Loading/Loading.html">
@@ -23,6 +23,8 @@
             <img class = "pix" src = "../Imagens/Pix.png" alt = "logo do pix"></img>
             <img class = "codigo" src = "../Imagens/Codigo.png" alt = "qr code"></img>
             <h1 class = "texto" >EXPIRA EM 5 MINUTOS</h1>
+            <p id="dados-doacao" class="dados-doacao"></p>
+            <script>const dados = new URLSearchParams(window.location.search); const valor = dados.get("valor"); const nome = dados.get("nome"); if (valor) document.getElementById("dados-doacao").textContent = "Doação de R$ " + Number(valor).toLocaleString("pt-BR", {minimumFractionDigits: 2}) + (nome ? " — " + nome : "");</script>
         </div>
     </section>
     <footer>

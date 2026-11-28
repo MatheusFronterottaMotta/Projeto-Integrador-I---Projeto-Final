@@ -12,20 +12,20 @@
             <ul class = "opcoes">
                 <li><a href = "../Início/Início.html"><button class = "opcao">INÍCIO</button></a></li>
                 <li><button class = "opcao">CRIAR</button></li>
-                <li><a href = "../Lista de Campanhas/ListadeCampanhas.html"><button class = "opcao">DOAR</button></a></li>
+                <li><a href = "../Lista de Campanhas/ListaDeCampanhas.html"><button class = "opcao">DOAR</button></a></li>
                 <li><button class = "opcao">CONTA</button></li>
             </ul>
         </h3>
     </header>
     <main class = "corpo">
         <div class = "coluna-esquerda">
-            <img class = "foto-principal" src = "../Imagens/Miguel.jpg" alt = "Miguel no hospital">
+            <img class = "foto-principal" id = "foto-principal" src = "../Imagens/Miguel.jpg" alt = "Miguel no hospital">
             <div class = "miniaturas">
-                <img src = "../Imagens/Pilulas.webp" alt = "Pilulas">
-                <img src = "../Imagens/Batimento.jpg" alt = "Medidor de coração">
-                <img src = "../Imagens/Miguel2.webp" alt = "Outra foto do Miguel">
-                <img src = "../Imagens/DoutorDoMiguel.jpg" alt = "Doutor que atende o Miguel">
-                <img src = "../Imagens/SemImagem.png" alt = "Imagem Vazia">
+                <img class="miniatura" src = "../Imagens/Pilulas.webp" alt = "Pilulas">
+                <img class="miniatura" src = "../Imagens/Batimento.jpg" alt = "Medidor de coração">
+                <img class="miniatura" src = "../Imagens/Miguel2.webp" alt = "Outra foto do Miguel">
+                <img class="miniatura" src = "../Imagens/DoutorDoMiguel.jpg" alt = "Doutor que atende o Miguel">
+                <img class="miniatura" src = "../Imagens/SemImagem.png" alt = "Imagem Vazia">
             </div>
             <div class = "barra-progresso">
                 <div class = "progresso-preenchido"></div>
@@ -54,5 +54,16 @@
     <footer>
         <h1 class = "final"></h1>
     </footer>
+    <script>
+        const fotoPrincipal = document.getElementById("foto-principal");
+        const miniaturas = document.querySelectorAll(".miniatura");
+
+        miniaturas.forEach(function(miniatura) {
+            miniatura.addEventListener("click", function() {
+                fotoPrincipal.src = miniatura.src;
+                fotoPrincipal.alt = miniatura.alt;
+            });
+        });
+    </script>
 </body>
 </html>

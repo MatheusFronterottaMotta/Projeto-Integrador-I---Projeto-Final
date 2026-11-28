@@ -1,10 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Pagamento.css">
+    <title>Todos Por Um | Doação</title>
 </head>
 <body>
+    <header>
+        <div class="cabecalho">
+            <p class="titulo">TODOS POR UM | DOAÇÕES HUMANITÁRIAS</p>
+            <nav class="opcoes">
+                <a href="../Início/Início.html">INÍCIO</a>
+                <a href="#">CRIAR</a>
+                <a href="../Lista de Campanhas/ListaDeCampanhas.html">DOAR</a>
+                <a href="#">CONTA</a>
+            </nav>
+        </div>
+    </header>
+    <main class="conteudo">
+        <section class="formulario">
+            <a class="voltar" href="../Campanha/Campanha.html" aria-label="Voltar à campanha"><img src="../Imagens/Voltar.png" alt="Voltar"></a>
+            <div class="topo-form">
+                <label class="nome-wrap"><span aria-hidden="true">♟</span><input id="nome" type="text" placeholder="Nome Completo" required></label>
+                <img class="pix-logo" src="../Imagens/Pix.png" alt="Pix, pagamento pelo Banco Central">
+            </div>
+            <label class="descricao-label" for="descricao">Descrição (opcional)</label>
+            <textarea id="descricao" placeholder="Escreva uma descrição..."></textarea>
+        </section>
+        <section class="doacao">
+            <img class="foto" src="../Imagens/Miguel.jpg" alt="Miguel, beneficiário da campanha">
+            <div class="valores" aria-label="Selecione o valor da doação">
+                <button type="button" data-valor="5">R$ 5,00</button>
+                <button type="button" data-valor="10">R$ 10,00</button>
+                <button type="button" data-valor="20">R$ 20,00</button>
+                <button type="button" data-valor="50">R$ 50,00</button>
+                <button type="button" data-valor="100">R$ 100,00</button>
+                <button type="button" id="outro">OUTRO</button>
+            </div>
+            <label class="valor-custom-label" for="valor-custom">Outro valor (R$)</label>
+            <input id="valor-custom" type="number" min="1" step="0.01" placeholder="Digite o valor" disabled>
+            <button id="gerar" class="gerar" type="button">GERAR QR CODE</button>
+            <p id="aviso" class="aviso" aria-live="polite"></p>
+        </section>
+    </main>
+    <footer></footer>
+    <script>
+        const botoesValor = document.querySelectorAll('[data-valor]');
+        const outro = document.getElementById('outro');
+        const valorCustom = document.getElementById('valor-custom');
+        const gerar = document.getElementById('gerar');
+        const aviso = document.getElementById('aviso');
+        let valorSelecionado = null;
 
+        botoesValor.forEach(botao => {
+            botao.addEventListener('click', () => {
+                botoesValor.forEach(b => b.classList.remove('selecionado'));
+                outro.classList.remove('selecionado');
+                botao.classList.add('selecionado');
+                valorCustom.value = '';
+                valorCustom.disabled = true;
+                valorSelecionado = Number(botao.dataset.valor);
+                aviso.textContent = '';
+            });
+        });
+        outro.addEventListener('click', () => {
+            botoesValor.forEach(b => b.classList.remove('selecionado'));
+            outro.classList.add('selecionado');
+            valorCustom.disabled = false;
+            valorCustom.focus();
+            valorSelecionado = null;
+        });
+        valorCustom.addEventListener('input', () => {
+            valorSelecionado = Number(valorCustom.value) > 0 ? Number(valorCustom.value) : null;
+        });
+        gerar.addEventListener('click', () => {
+            const nome = document.getElementById('nome').value.trim();
+            const descricao = document.getElementById('descricao').value.trim();
+            const parametros = new URLSearchParams({nome, valor: valorSelecionado ? valorSelecionado.toFixed(2) : '', descricao});
+            window.location.href = '../QR Code/QRCode.html?' + parametros.toString();
+        });
+    </script>
 </body>
 </html>

@@ -87,11 +87,17 @@ button:hover {
     font-family: Arial;
 }
 
+
+/* Barra inferior ajustada para não causar rolagem horizontal */
 .final {
     background-color: #044272;
-    margin: 0px;
+    margin: 0;
     padding: 20px;
-    width: 1880px;
-    position: absolute;
+    width: 100%;
+    box-sizing: border-box;
+    position: fixed;
     bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
 }
